@@ -1,6 +1,6 @@
 # 用 Codex 做 3D 人物动画，哪些环节已有公开证据？
 
-[首页](README.md) · [安装](SETUP.md) · [开始样片](START-HERE.md)　｜　2026-12-30
+[首页](README.md) · [安装](SETUP.md) · [风铃动画](WINDBELL.md) · [阿哈静帧与 MMD 调研](AHA-RESEARCH.md)　｜　2026-12-30
 
 ## 先看这三组
 

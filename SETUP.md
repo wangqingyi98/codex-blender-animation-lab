@@ -4,6 +4,10 @@
 
 下列是上游文档中的安装入口。操作前核对当前发行版和已有配置。这份记录不代表已经安装。
 
+## 0　阿哈静帧测试优先读这里
+
+按 [阿哈任务书](START-HERE.md) 执行。下载 [MMD Tools 对应发行版](https://github.com/MMD-Blender/blender_mmd_tools/releases)，先查 [兼容表](https://github.com/MMD-Blender/blender_mmd_tools)，在目标 Blender 的偏好设置中从磁盘安装对应插件包并启用。确认存在 PMX 导入入口，实际导入后检查中文路径与贴图。MCP 用于交互，bpy 用于可复现渲染。第 1 节的 FFmpeg、ffprobe 和第 4 节仅供 [风铃动画](WINDBELL.md) 使用。静帧验收见任务书第五节。
+
 ## 1　最小环境
 
 从 [Blender 官方下载页](https://www.blender.org/download/) 获取与模型兼容的稳定版，优先 5.2 LTS。已有可用版本可复用。Windows 可用官方 ZIP 放在独立用户目录，不必替换旧版。记录实际 blender.exe 路径，单独用 --version 测试。准备 [uv](https://docs.astral.sh/uv/)、Python 3.10+ 和 [FFmpeg / ffprobe](https://ffmpeg.org/download.html)。不要替换 Blender 内置 Python。只在使用下面 npx 路径时需要 Node.js 22.20+ 和 Git。
